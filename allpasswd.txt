@@ -1,0 +1,2 @@
+username = ad12
+paswd=122asadw
